@@ -1,2 +1,10 @@
 radio/* filter=lfs diff=lfs merge=lfs -text
 proprietary/vendor/lib64/libarcsoft_tfe_hdr.so filter=lfs diff=lfs merge=lfs -text
+proprietary/vendor/lib64/libaipasserbysegmentation.arcsoft.so filter=lfs diff=lfs merge=lfs -text
+proprietary/vendor/lib64/libaiphotoeraser.arcsoft.so filter=lfs diff=lfs merge=lfs -text
+proprietary/vendor/lib64/libarcsoft_Anti_EyeGlass_Reflection.so filter=lfs diff=lfs merge=lfs -text
+proprietary/vendor/lib64/libarcsoft_Anti_Glass_Reflection.so filter=lfs diff=lfs merge=lfs -text
+proprietary/vendor/lib64/libflare_reduction.arcsoft.so filter=lfs diff=lfs merge=lfs -text
+proprietary/vendor/lib64/libfusioninterpolation.arcsoft.so filter=lfs diff=lfs merge=lfs -text
+proprietary/vendor/lib64/liblivephotosr.arcsoft.so filter=lfs diff=lfs merge=lfs -text
+proprietary/vendor/lib64/libscenesegmentation.arcsoft.so filter=lfs diff=lfs merge=lfs -text

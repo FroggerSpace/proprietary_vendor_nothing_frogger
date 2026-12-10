@@ -896,11 +896,15 @@ PRODUCT_PACKAGES += \
     libagmclient \
     libaidenoiser \
     libaidenoiserv2 \
+    libaipasserbysegmentation.arcsoft \
+    libaiphotoeraser.arcsoft \
     libar-acdb \
     libar-gpr \
     libar-gsl \
     libar-pal \
     libarc.ion \
+    libarcsoft_Anti_EyeGlass_Reflection \
+    libarcsoft_Anti_Glass_Reflection \
     libarcsoft_ai_moon \
     libarcsoft_aiscenedetection \
     libarcsoft_beautyshot \
@@ -921,6 +925,7 @@ PRODUCT_PACKAGES += \
     libarcsoft_tfe_super_resolution \
     libarcsoft_triple_sat.old \
     libarcsoft_triple_sat \
+    libarcsoft_triple_zoomtranslator \
     libarmemlog \
     libats \
     libaudio_log_utils \
@@ -993,7 +998,9 @@ PRODUCT_PACKAGES += \
     libfastcvdsp_stub \
     libfastcvopt \
     libfeutils \
+    libflare_reduction.arcsoft \
     libfmpal \
+    libfusioninterpolation.arcsoft \
     libgame_enhance \
     libgeofencing \
     libgf_hal \
@@ -1029,6 +1036,7 @@ PRODUCT_PACKAGES += \
     libkeymasterutils \
     liblbs_core \
     liblistensoundmodel2vendor \
+    liblivephotosr.arcsoft \
     libllvm-glnext \
     libllvm-qcom \
     libllvm-qgl \
@@ -1196,6 +1204,7 @@ PRODUCT_PACKAGES += \
     libril-legacy \
     librilqmimiscservices \
     librpmb \
+    libscenesegmentation.arcsoft \
     libscveCommon \
     libscveCommon_stub \
     libscveObjectSegmentation \
@@ -1240,6 +1249,7 @@ PRODUCT_PACKAGES += \
     libtlpd_crypto \
     libtlpd_internal \
     libtlpd_logger \
+    libtriplecam_optical_zoom_control \
     libtriplecam_video_optical_zoom \
     libubifocus \
     libubwcp \
@@ -1340,6 +1350,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.cacert@1.0 \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
+    vendor.qti.hardware.camera.postproc@1.0-nothing \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
     vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk \
     vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk \
